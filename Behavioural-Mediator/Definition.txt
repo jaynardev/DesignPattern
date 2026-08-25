@@ -1,0 +1,8 @@
+﻿Mediator Interface (ITravelMediator): Defines methods for registering services and notifying them.
+Concrete Mediator (TravelMediator): Implements the ITravelMediator interface and manages communication between services.
+Service Interface (ITravelService): Defines methods for setting the mediator, sending messages, and receiving messages.
+Concrete Services (FlightService, HotelService, CarRentalService): Implement the ITravelService interface and communicate through the mediator.
+Client Code: Demonstrates how to use the mediator to manage communication between different travel services.
+
+
+Mediator Design Pattern can be used to manage interactions between different travel services, reducing the complexity of direct communication between them.

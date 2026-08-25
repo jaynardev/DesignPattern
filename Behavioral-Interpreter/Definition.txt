@@ -1,0 +1,11 @@
+﻿The Interpreter Design Pattern is useful for defining a grammatical representation for a language and providing an interpreter to process this grammar. In the context of a travel application, this pattern can be used to interpret and process travel-related commands or queries.
+
+Here's a C# console application example demonstrating the Interpreter Design Pattern for a travel application. This example will show how to interpret commands for booking flights, hotels, and car rentals.
+
+
+
+Context (TravelContext): Holds the command to be interpreted and the result of the interpretation.
+Abstract Expression (IExpression): Defines the Interpret method for all expression classes.
+Terminal Expressions (BookFlightExpression, BookHotelExpression, BookCarRentalExpression): Implement the IExpression interface and interpret specific commands.
+Non-Terminal Expression (TravelBookingExpression): Combines terminal expressions and interprets the overall command.
+Client Code: Reads a command from the user, creates a context, and uses the TravelBookingExpression to interpret the command.

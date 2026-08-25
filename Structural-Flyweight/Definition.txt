@@ -1,0 +1,1 @@
+﻿The Flyweight Design Pattern is useful for reducing memory usage by sharing as much data as possible with similar objects. Here's a simple example using a C# console application in the context of a travel domain. This example will demonstrate how to manage travel bookings efficiently by sharing common data among similar bookings.

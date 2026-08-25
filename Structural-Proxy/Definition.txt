@@ -1,0 +1,7 @@
+﻿roxy Design Pattern can be effectively used to manage access to the GDS services and payment gateways. This pattern can help in adding additional layers of control, such as caching, logging, or access control, without modifying the core logic of your APIs.
+
+
+Subject Interface (IGDSService): Defines the method for fetching flight data.
+Real Subject (RealGDSService): Implements the IGDSService interface and simulates fetching data from a GDS service.
+Proxy (GDSServiceProxy): Controls access to the RealGDSService object, adding caching functionality to reduce redundant calls to the real service.
+Client Code: Uses the GDSServiceProxy to fetch flight data, demonstrating how the proxy manages access and caching.

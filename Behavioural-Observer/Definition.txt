@@ -1,0 +1,6 @@
+﻿Subject Interface (ISubject): Defines methods for registering, removing, and notifying observers.
+Concrete Subject (TravelService): Implements the ISubject interface and maintains a list of observers. It notifies them when its state changes.
+Observer Interface (IObserver): Defines the Update method that observers must implement.
+Concrete Observer (TravelAgent): Implements the IObserver interface and reacts to updates from the subject.
+Client Code: Demonstrates registering and removing observers and changing the state of the subject to trigger notifications.
+Output

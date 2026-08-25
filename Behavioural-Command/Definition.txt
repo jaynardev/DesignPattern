@@ -1,0 +1,9 @@
+﻿The Command Design Pattern is ideal for encapsulating a request as an object, allowing for parameterization of clients with queues, requests, and operations. Here's a C# console application example demonstrating the Command Design Pattern for a travel application, focusing on booking operations.
+
+
+
+Command Interface (ICommand): Defines the Execute method for all command objects.
+Receiver (TravelBookingSystem): Contains the business logic for booking flights, hotels, and car rentals.
+Concrete Commands (BookFlightCommand, BookHotelCommand, BookCarRentalCommand): Implement the ICommand interface and call the appropriate methods on the receiver.
+Invoker (TravelAgent): Stores and executes commands.
+Client Code: Creates command objects, adds them to the invoker, and executes them.

@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Structural_Facade
+{
+    public class HotelBooking
+    {
+        public void BookHotel(string details)
+        {
+            Console.WriteLine($"Hotel booked: {details}");
+        }
+    }
+
+}

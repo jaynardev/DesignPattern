@@ -1,0 +1,3 @@
+﻿Subsystem Classes: FlightBooking, HotelBooking, and CarRental represent different parts of the travel booking system.
+Facade Class (TravelFacade): Provides a simplified interface to the client by aggregating calls to the subsystem classes.
+Client Code: Uses the TravelFacade to book a complete travel package without needing to interact with each subsystem individually.

@@ -1,0 +1,7 @@
+﻿The Template Method Design Pattern is useful for defining the skeleton of an algorithm in a method, deferring some steps to subclasses. This pattern allows subclasses to redefine certain steps of an algorithm without changing its structure. In the context of your travel application, this pattern can be used to handle different types of travel bookings (e.g., flights, hotels, car rentals) while keeping the booking process consistent.
+
+
+
+Abstract Class (TravelBooking): Defines the template method Book and abstract methods for each step of the booking process.
+Concrete Classes (FlightBooking, HotelBooking, CarRentalBooking): Implement the abstract methods to provide specific behavior for each type of booking.
+Client Code: Demonstrates how to use the template method to perform different types of bookings.

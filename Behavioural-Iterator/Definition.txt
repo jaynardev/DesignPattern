@@ -1,0 +1,7 @@
+﻿Iterator Interface (IIterator): Defines methods for accessing and traversing elements.
+Aggregate Interface (IAggregate): Defines a method for creating an iterator.
+Concrete Iterator (TravelIterator): Implements the IIterator interface and provides the logic for iterating over the collection.
+Concrete Aggregate (TravelCollection): Implements the IAggregate interface and provides a method to add items to the collection and create an iterator.
+Client Code: Demonstrates how to use the iterator to traverse the collection of travel bookings.
+
+
